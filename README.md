@@ -63,6 +63,18 @@ Simulation d'attaque (Cyber Kill Chain), durcissement, journalisation auditd, an
 
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white) ![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white) ![auditd](https://img.shields.io/badge/auditd-2E3440?style=flat-square)
 
+### 🔍 [Audit de sécurité d'un système Linux](https://github.com/sabrine-ouarchane/audit-securite-linux)
+
+Audit manuel et automatisé d'un serveur Ubuntu 24.04 selon l'ANSSI, la DGSSI et le CIS : script d'audit (68 contrôles), Lynis, OpenSCAP et OpenVAS, rejeu d'attaques (nmap, Hydra, élévation de privilèges), durcissement sûr et réversible, et tableau de bord de consolidation. **Conformité ANSSI passée de 41 % à 90 %.**
+
+![Lynis](https://img.shields.io/badge/Lynis-2E3440?style=flat-square) ![OpenSCAP](https://img.shields.io/badge/OpenSCAP-004088?style=flat-square) ![OpenVAS](https://img.shields.io/badge/OpenVAS-66C430?style=flat-square) ![Hydra](https://img.shields.io/badge/Hydra-C8102E?style=flat-square) ![ANSSI](https://img.shields.io/badge/ANSSI-003399?style=flat-square) ![DGSSI](https://img.shields.io/badge/DGSSI-006233?style=flat-square)
+
+### 🤖 [RAG sécurisé pour la Cyber Threat Intelligence](https://github.com/sabrine-ouarchane/secure-cti-rag)
+
+Assistant RAG interrogeant les CVE et le référentiel MITRE ATT&CK, qui cite ses sources et valide leur provenance, testé contre des documents trompeurs ou malveillants.
+
+![RAG](https://img.shields.io/badge/RAG-412991?style=flat-square) ![Embeddings](https://img.shields.io/badge/Embeddings-5A4FCF?style=flat-square) ![CVE](https://img.shields.io/badge/CVE-C8102E?style=flat-square) ![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-C8102E?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
 ---
 
 ## 🛠️ Compétences
