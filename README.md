@@ -33,6 +33,13 @@ Détection des EPI, des comportements à risque et des situations homme-machine 
 
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-00B3A4?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Attaques adverses](https://img.shields.io/badge/Robustesse_adverse-FGSM_%7C_PGD-C8102E?style=flat-square)
 
+### 🎯 [AD-Hunter : détection en temps réel des attaques Active Directory](https://github.com/sabrine-ouarchane/ad-hunter)
+*Projet Big Data en binôme, ENSA Béni Mellal*
+
+Les journaux Windows transitent par Apache Kafka (KRaft, partitionné par machine) et sont analysés par Spark Structured Streaming avec des règles alignées sur MITRE ATT&CK : règles par événement en une seule passe, fenêtres de 5 minutes avec watermark (password spraying, Kerberoasting) et jointure entre deux flux. Une corrélation par union-find regroupe les alertes en incidents, dessinés en direct sur le plan d'une entreprise simulée de 300 employés, du poste compromis jusqu'au DCSync. Évalué sur des attaques réelles (OTRF, Splunk) : **17 étapes d'attaque sur 17 détectées, 0 fausse alerte, 31 alertes regroupées en 3 incidents, 1 716 événements/s.**
+
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![Spark](https://img.shields.io/badge/Spark_Structured_Streaming-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-C8102E?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
 ### ⛓️ [CrowdFund DAO : crowdfunding décentralisé et sécurisé](https://github.com/sabrine-ouarchane/crowdfund-dao)
 
 Smart contracts Solidity (jeton ERC-20, gouvernance DAO avec snapshot et timelock, multisig 2-sur-3), dApp React et IPFS, **46 tests dont fuzzing**, audit Slither, déploiement sur Sepolia et détection de fraude en Python.
@@ -93,6 +100,8 @@ Assistant RAG interrogeant les CVE et le référentiel MITRE ATT&CK, qui cite se
 <img src="https://img.shields.io/badge/MITRE_ATT%26CK-C8102E?style=flat-square"/>
 <img src="https://img.shields.io/badge/YOLOv8-00B3A4?style=flat-square"/>
 <img src="https://img.shields.io/badge/LLM_%26_RAG-412991?style=flat-square"/>
+<img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spark_Streaming-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/>
 
 </div>
 
